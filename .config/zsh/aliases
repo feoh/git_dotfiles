@@ -63,3 +63,6 @@ alias marp='npx -y @marp-team/marp-cli@latest'
 
 # Be logged in to all MIT OL pipelines
 alias flylogin='fly login -t pr-main -c https://cicd.odl.mit.edu && fly login -t infrastructure -c https://cicd.odl.mit.edu &&  fly login -t ocw  -c https://cicd.odl.mit.edu'
+
+# Choppy BT audio fix
+alias fixchoppyaudio='bluetoothctl disconnect 80:C3:BA:59:A3:EC && sleep 4 && bluetoothctl connect 80:C3:BA:59:A3:EC'

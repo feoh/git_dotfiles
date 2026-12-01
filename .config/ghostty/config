@@ -1,4 +1,6 @@
-font-family = FiraCode Nerd Font Mono
+#font-family = FiraCode Nerd Font Mono
+#font-family = AtkynsonMono Nerd Font Mono
+font-family = IosevkaTerm Nerd Font Mono
 #font-size = 16
 cursor-style-blink = true
 cursor-style = block
