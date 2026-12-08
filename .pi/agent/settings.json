@@ -5,13 +5,31 @@
     "reserveTokens": 20000,
     "modelOverrides": {
       "claude-bridge/claude-opus-5-5": {
-        "reserveTokens": 300000
+        "reserveTokens": 150000
       },
       "claude-bridge/claude-sonnet-5-5": {
-        "reserveTokens": 300000
+        "reserveTokens": 150000
       },
-      "claude-bridge/claude-fable-5-1": {
-        "reserveTokens": 300000
+      "claude-bridge/claude-haiku-5-5": {
+        "reserveTokens": 150000
+      },
+      "claude-bridge/claude-fable-5-2": {
+        "reserveTokens": 150000
+      },
+      "ollama/gemma4:latest": {
+        "reserveTokens": 19661
+      },
+      "openai/gpt-6-luna": {
+        "reserveTokens": 40800
+      },
+      "openai/gpt-6.1-sol": {
+        "reserveTokens": 40800
+      },
+      "openai/gpt-6.1-terra": {
+        "reserveTokens": 40800
+      },
+      "openai/gpt-6.2-astra": {
+        "reserveTokens": 40800
       }
     }
   },
@@ -29,7 +47,7 @@
     "claude-bridge/claude-fable-5-2",
     "openai/gpt-6.2-astra"
   ],
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "packages": [
     "git:github.com/elidickinson/pi-claude-bridge",
     "npm:@ff-labs/pi-fff@0.10.6-nightly.9c39dd7",
@@ -46,6 +64,6 @@
     "{\"source\":\"git:github.com/elidickinson/pi-claude-bridge\",\"scope\":\"user\"}": "0.13.2",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:@mrclrchtr/supi-insights\",\"scope\":\"user\"}": "16.0.0"
+    "{\"source\":\"npm:@mrclrchtr/supi-insights\",\"scope\":\"user\"}": "20.0.0"
   }
 }
