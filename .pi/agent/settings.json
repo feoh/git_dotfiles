@@ -38,32 +38,34 @@
   "defaultThinkingLevel": "high",
   "enabledModels": [
     "ollama/gemma4:latest",
-    "claude-bridge/claude-opus-5-5",
-    "claude-bridge/claude-sonnet-5-5",
-    "claude-bridge/claude-haiku-5-5",
     "openai/gpt-6-luna",
-    "openai/gpt-6.1-sol",
     "openai/gpt-6.1-terra",
-    "claude-bridge/claude-fable-5-2",
-    "openai/gpt-6.2-astra"
+    "polystrata/qwen4-35b-a3b-ud-q4_k_xl",
+    "openai/gpt-6.3-astra",
+    "openai/gpt-6.2-sol",
+    "claude-code/claude-opus-5-5",
+    "claude-code/claude-fable-5-2",
+    "claude-code/claude-sonnet-5-5",
+    "claude-code/claude-haiku-5-5"
   ],
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
-    "git:github.com/elidickinson/pi-claude-bridge",
     "npm:@ff-labs/pi-fff@0.10.6-nightly.9c39dd7",
     "npm:pi-subagents",
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-web-access",
     "npm:@mrclrchtr/supi-insights",
-    "npm:pi-inspector"
+    "npm:pi-inspector",
+    "https://github.com/earendil-works/pi-claude-code"
   ],
   "theme": "dark",
-  "hideThinkingBlock": true,
+  "hideThinkingBlock": false,
   "deviceId": "c3ff548a-ae8c-465b-800e-3b66219759e6",
   "extensionChangelogVersions": {
-    "{\"source\":\"git:github.com/elidickinson/pi-claude-bridge\",\"scope\":\"user\"}": "0.13.2",
+    "{\"source\":\"git:github.com/elidickinson/pi-claude-bridge\",\"scope\":\"user\"}": "0.13.3",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:@mrclrchtr/supi-insights\",\"scope\":\"user\"}": "20.0.0"
-  }
+  },
+  "radiusIntroShown": true
 }

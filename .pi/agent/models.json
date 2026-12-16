@@ -1,5 +1,28 @@
 {
   "providers": {
+    "polystrata": {
+      "api": "openai-completions",
+      "apiKey": "polystrata",
+      "baseUrl": "http://127.0.0.1:8080/v1",
+      "models": [
+        {
+          "id": "qwen4-35b-a3b-ud-q4_k_xl",
+          "name": "Qwen4-35B-A3B UD-Q4_K_XL (PolyStrata)",
+          "contextWindow": 131072,
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "medium": null,
+            "xhigh": "xhigh"
+          }
+        }
+      ]
+    },
     "ollama": {
       "api": "openai-completions",
       "apiKey": "ollama",

@@ -51,6 +51,12 @@
         "clientId": "toolhive-swe-cli",
         "callbackUrl": "http://localhost:8080/callback"
       }
+    },
+    "radius": {
+      "url": "https://radius.pi.dev/mcp",
+      "auth": {
+        "provider": "radius"
+      }
     }
   }
 }
