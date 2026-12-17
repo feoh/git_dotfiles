@@ -34,10 +34,9 @@
     }
   },
   "defaultModel": "claude-opus-5-5",
-  "defaultProvider": "claude-bridge",
+  "defaultProvider": "claude-code",
   "defaultThinkingLevel": "high",
   "enabledModels": [
-    "ollama/gemma4:latest",
     "openai/gpt-6-luna",
     "openai/gpt-6.1-terra",
     "polystrata/qwen4-35b-a3b-ud-q4_k_xl",

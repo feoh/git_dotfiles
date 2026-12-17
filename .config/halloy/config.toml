@@ -1,0 +1,60 @@
+# Halloy config.
+#
+# For a complete list of available options,
+# please visit https://halloy.chat/configuration.html
+
+# soju bouncer on parolas (VM 100 on wintermute), tailnet only.
+# Tailscale terminates TLS on :6697 and forwards to soju's local IRC listener.
+# Networks (Libera.Chat, EFNet, DALNet) are discovered automatically through
+# soju's bouncer-networks extension; channels are managed by soju.
+
+# Blind guy mode :)
+scale_factor = 1.25
+
+# Theme file lives in ~/.config/halloy/themes/catppuccin-mocha.toml.
+# Root key: must stay above every [section].
+theme = "catppuccin-mocha"
+
+[servers.parolas]
+nickname = "feoh"
+username = "feoh"
+realname = "Chris Patti"
+server = "parolas.reedfish-regulus.ts.net"
+port = 6697
+use_tls = true
+
+[servers.parolas.sasl.plain]
+username = "feoh"
+# On first connect Halloy prompts for the soju password and stores it in the
+# system keyring (KWallet via Secret Service). Nothing secret lives in this file.
+password_keyring = true
+
+[buffer.chathistory]
+infinite_scroll = true
+
+# I can't handle a million panes.
+
+[actions.buffer]
+click_channel_name = "replace-pane"
+click_highlight = "replace-pane"
+click_nickname = "replace-pane"
+join_channel = "replace-pane"
+open_internal = "replace-pane"
+message_channel = "replace-pane"
+message_user = "replace-pane"
+
+[actions.sidebar]
+buffer = "replace-pane"
+
+# Make channels where my nick was mentioned stand out from plain unread ones.
+# Color comes from general.highlight_indicator in the theme.
+[sidebar.highlight_indicator]
+title = true
+icon = "star"
+icon_size = 10
+
+# Treat unread private messages (queries) as mentions, so they get the same
+# red star and red name.
+[sidebar.unread_indicator]
+query_as_highlight = true
+

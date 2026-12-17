@@ -1,0 +1,25 @@
+# Halloy config.
+#
+# For a complete list of available options,
+# please visit https://halloy.chat/configuration.html
+
+# soju bouncer on parolas (VM 100 on wintermute), tailnet only.
+# Tailscale terminates TLS on :6697 and forwards to soju's local IRC listener.
+# Networks (Libera.Chat, EFNet, DALNet) are discovered automatically through
+# soju's bouncer-networks extension; channels are managed by soju.
+[servers.parolas]
+nickname = "feoh"
+username = "feoh"
+realname = "Chris Patti"
+server = "parolas.reedfish-regulus.ts.net"
+port = 6697
+use_tls = true
+
+[servers.parolas.sasl.plain]
+username = "feoh"
+# On first connect Halloy prompts for the soju password and stores it in the
+# system keyring (KWallet via Secret Service). Nothing secret lives in this file.
+password_keyring = true
+
+[buffer.chathistory]
+infinite_scroll = true
