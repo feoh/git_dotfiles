@@ -1,3 +1,3 @@
 [submodule ".config/nvim"]
 	path = .config/nvim
-	url = git@github.com:feoh/minimalist_config.git
+	url = git@github.com:feoh/minimalist_neovim_config.git
