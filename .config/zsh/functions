@@ -236,9 +236,37 @@ _feoh_tailscale_check() {
   return 1
 }
 
+# Pick the Claude subscription account from the current directory: anything
+# under ~/src/personal/gloria uses chris@withgloria.org (its own Claude Code
+# config dir); everywhere else uses the default ~/.claude (cpatti@mit.edu).
+# An explicit CLAUDE_CONFIG_DIR / PI_CLAUDE_CODE_CONFIG_DIR always wins.
+# One-time setup: cd ~/src/personal/gloria && claude auth login
+_feoh_claude_account() {
+  local gloria_root="$HOME/src/personal/gloria"
+  local gloria_config="$HOME/.claude-gloria"
+  if [[ "$PWD/" == "$gloria_root/"* ]]; then
+    print -r -- "$gloria_config"
+  fi
+}
+
 # Pin the curl-installed (managed) pi so a stray npm/volta global can't shadow it.
-pi() { _feoh_tailscale_check; _agent_with_op "$HOME/.local/bin/pi" "$@" }
-claude() { _agent_with_op claude "$@" }
+pi() {
+  _feoh_tailscale_check
+  local account="$(_feoh_claude_account)"
+  if [[ -n "$account" && -z "$PI_CLAUDE_CODE_CONFIG_DIR$CLAUDE_CONFIG_DIR" ]]; then
+    print -u2 -P "%F{cyan}pi: Claude account = Gloria ($account)%f"
+    local -x PI_CLAUDE_CODE_CONFIG_DIR="$account"
+  fi
+  _agent_with_op "$HOME/.local/bin/pi" "$@"
+}
+claude() {
+  local account="$(_feoh_claude_account)"
+  if [[ -n "$account" && -z "$CLAUDE_CONFIG_DIR" ]]; then
+    print -u2 -P "%F{cyan}claude: account = Gloria ($account)%f"
+    local -x CLAUDE_CONFIG_DIR="$account"
+  fi
+  _agent_with_op claude "$@"
+}
 # The personal Witan server needs WITAN_MEMORY_TOKEN from the same env file.
 # Read it from the cache rather than calling op on every invocation (~2.5s),
 # and export only that one variable. Work targets ignore it.

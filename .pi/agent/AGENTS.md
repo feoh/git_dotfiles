@@ -62,6 +62,12 @@
 
 - Every time you refer to a pull request in text the user reads, present it as a clickable link with its full URL (e.g. `https://github.com/mitodl/ol-infrastructure/pull/6307`). This covers every reply, not just summaries or reports, and repeat mentions of a PR already linked earlier. Never write a bare `PR 1903`, `#1903`, or `owner/repo#1903`. If you know the PR, you have its URL; making the user look it up wastes their time. Do the same for any issue that needs action, and for CI runs or jobs whose status you report.
 
+## Reporting user decisions
+
+- Report only concrete, unresolved choices that genuinely require the user's selection. Standing guardrails, prohibitions, pre-authorizations, policies, and scope constraints are instructions to follow—not decisions—and must never be repeated as a numbered "reserved decisions" list or reframed as hypothetical questions.
+- Witan `reserved_decisions` metadata is not itself proof that an item is a decision. Inspect each item and include it only if it describes an actual unresolved choice. If the user corrects this classification, treat that correction as authoritative and fix the source metadata/instructions where practical.
+- If no concrete choice is needed, say "No decisions needed." Do not pad the response with guardrails.
+
 ## GitHub issues
 
 - The GitHub CLI (`gh`) is available and should be used for GitHub issue work.

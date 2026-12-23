@@ -33,7 +33,7 @@
       }
     }
   },
-  "defaultModel": "claude-opus-5-5",
+  "defaultModel": "claude-opus-5-6",
   "defaultProvider": "claude-code",
   "defaultThinkingLevel": "high",
   "enabledModels": [
@@ -42,12 +42,12 @@
     "polystrata/qwen4-35b-a3b-ud-q4_k_xl",
     "openai/gpt-6.3-astra",
     "openai/gpt-6.2-sol",
-    "claude-code/claude-opus-5-5",
     "claude-code/claude-fable-5-2",
-    "claude-code/claude-sonnet-5-5",
-    "claude-code/claude-haiku-5-5"
+    "claude-code/claude-haiku-5-5",
+    "claude-code/claude-opus-5-6",
+    "claude-code/claude-sonnet-5-6"
   ],
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.11.0",
   "packages": [
     "npm:@ff-labs/pi-fff@0.10.6-nightly.9c39dd7",
     "npm:pi-subagents",
@@ -62,7 +62,7 @@
   "deviceId": "c3ff548a-ae8c-465b-800e-3b66219759e6",
   "extensionChangelogVersions": {
     "{\"source\":\"git:github.com/elidickinson/pi-claude-bridge\",\"scope\":\"user\"}": "0.13.3",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:@mrclrchtr/supi-insights\",\"scope\":\"user\"}": "21.0.0"
   },
